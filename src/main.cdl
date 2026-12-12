@@ -5,8 +5,8 @@ import "lumen.cdl";
 fn on_ready() {
     signal<int>("clicks").set(0);
 
-    get_by_id("bump").on("click", "on_bump");
-    get_by_id("reset").on("click", "on_reset");
+    document::get_by_id("bump").on("click", "on_bump");
+    document::get_by_id("reset").on("click", "on_reset");
 }
 
 // A handler is called with the event id. Wrap it with `event(ev)` to read the

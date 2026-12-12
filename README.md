@@ -4,7 +4,7 @@ The classic click counter, scripted in candela.
 
 What it shows:
 
-- Element handles. `get_by_id("bump")` returns a node you can call methods
+- Element handles. `document::get_by_id("bump")` returns a node you can call methods
   on, the same way `document.getElementById` does on the web.
 - Per-element event binding. `node.on("click", "on_bump")` sends clicks on
   that one element straight to that one function, which reads better than
